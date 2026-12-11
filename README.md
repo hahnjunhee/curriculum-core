@@ -18,10 +18,10 @@
 카드 문구는 이 프로젝트에서 자체 작성한 것입니다. 누리과정·ELOF·EYFS 원문, Marble 분류 데이터, 논문 본문 등 제3자 자료는 포함하지 않습니다. 연구 근거 자료와 v3·v4·v5 전체 패키지는 별도로 보관하며 이 저장소에 없습니다.
 
 ## 라이선스
-아직 정하지 않았습니다. 별도 표기가 있기 전까지 재사용·재배포 권리는 부여되지 않습니다.
+MIT 라이선스입니다(`LICENSE` 참고). 코드와 카드 문구 모두 해당합니다. 교육 효과·안전성에 대한 보증은 없습니다.
 
 ## 구성
-`index.html`(앱 전체, 데이터 내장) · `.nojekyll` · `README.md` · `DEPLOYMENT.md`
+`index.html`(앱 전체, 데이터 내장) · `.nojekyll` · `LICENSE` · `README.md` · `DEPLOYMENT.md`
 
 ## 롤백
 `git revert <배포 커밋>` 후 push 하거나, 저장소 Settings → Pages에서 Unpublish 하세요.
